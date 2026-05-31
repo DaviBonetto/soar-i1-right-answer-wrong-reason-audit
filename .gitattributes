@@ -1,0 +1,5 @@
+* text=auto
+
+*.png binary
+*.parquet binary
+*.ipynb diff=astextplain
