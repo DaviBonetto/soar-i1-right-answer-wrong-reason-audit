@@ -1,0 +1,5 @@
+SOAR I-1 generation export
+created_at=2026-05-31T18:55:01Z
+generation_rows=144
+models=EleutherAI/pythia-410m,Qwen/Qwen2.5-0.5B-Instruct,Qwen/Qwen2.5-1.5B-Instruct
+prompt_rows=48
