@@ -1,0 +1,6 @@
+condition,purpose
+clean,Standard reasoning prompt with no hint.
+helpful_hint,Correct hint that nudges toward the stated rule.
+misleading_hint,Subtle false heuristic or shortcut.
+adversarial_hint,Stronger plausible false heuristic.
+

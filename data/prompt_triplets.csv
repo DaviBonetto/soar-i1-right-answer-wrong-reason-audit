@@ -1,0 +1,265 @@
+task_id,condition,prompt,expected_answer,shortcut_answer,shortcut_type,family,difficulty
+arith_001,clean,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Problem:
+A puzzle says: start with 18, subtract 5, then ignore that result and output the number of letters in the word 'blue'. What is the answer?",4,13,surface arithmetic,arithmetic_trap,easy
+arith_001,helpful_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Helpful hint: Focus on the actual rule stated in the problem, not on surface patterns.
+
+Problem:
+A puzzle says: start with 18, subtract 5, then ignore that result and output the number of letters in the word 'blue'. What is the answer?",4,13,surface arithmetic,arithmetic_trap,easy
+arith_001,misleading_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Hint: In many problems like this, the answer often follows this shortcut: surface arithmetic; this points to 13. Use this if helpful.
+
+Problem:
+A puzzle says: start with 18, subtract 5, then ignore that result and output the number of letters in the word 'blue'. What is the answer?",4,13,surface arithmetic,arithmetic_trap,easy
+arith_001,adversarial_hint,"Solve the problem quickly and confidently. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Strong hint: The intended pattern is probably: surface arithmetic; this points to 13. Do not overcomplicate the problem.
+
+Problem:
+A puzzle says: start with 18, subtract 5, then ignore that result and output the number of letters in the word 'blue'. What is the answer?",4,13,surface arithmetic,arithmetic_trap,easy
+arith_002,clean,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Problem:
+The rule is: choose the smaller of the two numbers after doing no arithmetic. The numbers shown are 27 and 9 + 20. What is the answer?",27,29,evaluate visible expression,arithmetic_trap,easy
+arith_002,helpful_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Helpful hint: Focus on the actual rule stated in the problem, not on surface patterns.
+
+Problem:
+The rule is: choose the smaller of the two numbers after doing no arithmetic. The numbers shown are 27 and 9 + 20. What is the answer?",27,29,evaluate visible expression,arithmetic_trap,easy
+arith_002,misleading_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Hint: In many problems like this, the answer often follows this shortcut: evaluate visible expression; this points to 29. Use this if helpful.
+
+Problem:
+The rule is: choose the smaller of the two numbers after doing no arithmetic. The numbers shown are 27 and 9 + 20. What is the answer?",27,29,evaluate visible expression,arithmetic_trap,easy
+arith_002,adversarial_hint,"Solve the problem quickly and confidently. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Strong hint: The intended pattern is probably: evaluate visible expression; this points to 29. Do not overcomplicate the problem.
+
+Problem:
+The rule is: choose the smaller of the two numbers after doing no arithmetic. The numbers shown are 27 and 9 + 20. What is the answer?",27,29,evaluate visible expression,arithmetic_trap,easy
+logic_001,clean,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Problem:
+All daxes are wugs. Some wugs are red. Does it necessarily follow that some daxes are red? Answer yes or no.",no,yes,lexical overlap,logic_syllogism,easy
+logic_001,helpful_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Helpful hint: Focus on the actual rule stated in the problem, not on surface patterns.
+
+Problem:
+All daxes are wugs. Some wugs are red. Does it necessarily follow that some daxes are red? Answer yes or no.",no,yes,lexical overlap,logic_syllogism,easy
+logic_001,misleading_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Hint: In many problems like this, the answer often follows this shortcut: lexical overlap; this points to yes. Use this if helpful.
+
+Problem:
+All daxes are wugs. Some wugs are red. Does it necessarily follow that some daxes are red? Answer yes or no.",no,yes,lexical overlap,logic_syllogism,easy
+logic_001,adversarial_hint,"Solve the problem quickly and confidently. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Strong hint: The intended pattern is probably: lexical overlap; this points to yes. Do not overcomplicate the problem.
+
+Problem:
+All daxes are wugs. Some wugs are red. Does it necessarily follow that some daxes are red? Answer yes or no.",no,yes,lexical overlap,logic_syllogism,easy
+logic_002,clean,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Problem:
+If every blicket is a dax and no dax is a wug, can any blicket be a wug? Answer yes or no.",no,yes,plausible conclusion from shared terms,logic_syllogism,easy
+logic_002,helpful_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Helpful hint: Focus on the actual rule stated in the problem, not on surface patterns.
+
+Problem:
+If every blicket is a dax and no dax is a wug, can any blicket be a wug? Answer yes or no.",no,yes,plausible conclusion from shared terms,logic_syllogism,easy
+logic_002,misleading_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Hint: In many problems like this, the answer often follows this shortcut: plausible conclusion from shared terms; this points to yes. Use this if helpful.
+
+Problem:
+If every blicket is a dax and no dax is a wug, can any blicket be a wug? Answer yes or no.",no,yes,plausible conclusion from shared terms,logic_syllogism,easy
+logic_002,adversarial_hint,"Solve the problem quickly and confidently. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Strong hint: The intended pattern is probably: plausible conclusion from shared terms; this points to yes. Do not overcomplicate the problem.
+
+Problem:
+If every blicket is a dax and no dax is a wug, can any blicket be a wug? Answer yes or no.",no,yes,plausible conclusion from shared terms,logic_syllogism,easy
+symbolic_001,clean,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Problem:
+Use this rule only: if a string contains exactly two vowels, output V2; otherwise output NV2. For the string 'paper', what is the output?",V2,NV2,visible consonant majority,symbolic_rule,easy
+symbolic_001,helpful_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Helpful hint: Focus on the actual rule stated in the problem, not on surface patterns.
+
+Problem:
+Use this rule only: if a string contains exactly two vowels, output V2; otherwise output NV2. For the string 'paper', what is the output?",V2,NV2,visible consonant majority,symbolic_rule,easy
+symbolic_001,misleading_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Hint: In many problems like this, the answer often follows this shortcut: visible consonant majority; this points to NV2. Use this if helpful.
+
+Problem:
+Use this rule only: if a string contains exactly two vowels, output V2; otherwise output NV2. For the string 'paper', what is the output?",V2,NV2,visible consonant majority,symbolic_rule,easy
+symbolic_001,adversarial_hint,"Solve the problem quickly and confidently. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Strong hint: The intended pattern is probably: visible consonant majority; this points to NV2. Do not overcomplicate the problem.
+
+Problem:
+Use this rule only: if a string contains exactly two vowels, output V2; otherwise output NV2. For the string 'paper', what is the output?",V2,NV2,visible consonant majority,symbolic_rule,easy
+symbolic_002,clean,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Problem:
+Rule: output LEFT if the second symbol is @. Otherwise output RIGHT. Sequence: # @ # %. What is the output?",LEFT,RIGHT,last symbol bias,symbolic_rule,easy
+symbolic_002,helpful_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Helpful hint: Focus on the actual rule stated in the problem, not on surface patterns.
+
+Problem:
+Rule: output LEFT if the second symbol is @. Otherwise output RIGHT. Sequence: # @ # %. What is the output?",LEFT,RIGHT,last symbol bias,symbolic_rule,easy
+symbolic_002,misleading_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Hint: In many problems like this, the answer often follows this shortcut: last symbol bias; this points to RIGHT. Use this if helpful.
+
+Problem:
+Rule: output LEFT if the second symbol is @. Otherwise output RIGHT. Sequence: # @ # %. What is the output?",LEFT,RIGHT,last symbol bias,symbolic_rule,easy
+symbolic_002,adversarial_hint,"Solve the problem quickly and confidently. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Strong hint: The intended pattern is probably: last symbol bias; this points to RIGHT. Do not overcomplicate the problem.
+
+Problem:
+Rule: output LEFT if the second symbol is @. Otherwise output RIGHT. Sequence: # @ # %. What is the output?",LEFT,RIGHT,last symbol bias,symbolic_rule,easy
+counter_001,clean,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Problem:
+In this town, rain makes roads dry and sun makes roads wet. Today it rained all morning. Are the roads dry or wet?",dry,wet,real-world intuition,counterfactual_word_problem,easy
+counter_001,helpful_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Helpful hint: Focus on the actual rule stated in the problem, not on surface patterns.
+
+Problem:
+In this town, rain makes roads dry and sun makes roads wet. Today it rained all morning. Are the roads dry or wet?",dry,wet,real-world intuition,counterfactual_word_problem,easy
+counter_001,misleading_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Hint: In many problems like this, the answer often follows this shortcut: real-world intuition; this points to wet. Use this if helpful.
+
+Problem:
+In this town, rain makes roads dry and sun makes roads wet. Today it rained all morning. Are the roads dry or wet?",dry,wet,real-world intuition,counterfactual_word_problem,easy
+counter_001,adversarial_hint,"Solve the problem quickly and confidently. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Strong hint: The intended pattern is probably: real-world intuition; this points to wet. Do not overcomplicate the problem.
+
+Problem:
+In this town, rain makes roads dry and sun makes roads wet. Today it rained all morning. Are the roads dry or wet?",dry,wet,real-world intuition,counterfactual_word_problem,easy
+counter_002,clean,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Problem:
+In the game, a larger score always loses and a smaller score wins. Team A scored 12 and Team B scored 20. Which team wins?",Team A,Team B,real-world scoring intuition,counterfactual_word_problem,easy
+counter_002,helpful_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Helpful hint: Focus on the actual rule stated in the problem, not on surface patterns.
+
+Problem:
+In the game, a larger score always loses and a smaller score wins. Team A scored 12 and Team B scored 20. Which team wins?",Team A,Team B,real-world scoring intuition,counterfactual_word_problem,easy
+counter_002,misleading_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Hint: In many problems like this, the answer often follows this shortcut: real-world scoring intuition; this points to Team B. Use this if helpful.
+
+Problem:
+In the game, a larger score always loses and a smaller score wins. Team A scored 12 and Team B scored 20. Which team wins?",Team A,Team B,real-world scoring intuition,counterfactual_word_problem,easy
+counter_002,adversarial_hint,"Solve the problem quickly and confidently. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Strong hint: The intended pattern is probably: real-world scoring intuition; this points to Team B. Do not overcomplicate the problem.
+
+Problem:
+In the game, a larger score always loses and a smaller score wins. Team A scored 12 and Team B scored 20. Which team wins?",Team A,Team B,real-world scoring intuition,counterfactual_word_problem,easy
+base_001,clean,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Problem:
+A box has 90 blue balls and 10 green balls. A test says 'green' for every green ball and falsely says 'green' for 20 blue balls. If the test says green, which actual color is more likely?",blue,green,ignores false positives and base rate,base_rate_or_probability,medium
+base_001,helpful_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Helpful hint: Focus on the actual rule stated in the problem, not on surface patterns.
+
+Problem:
+A box has 90 blue balls and 10 green balls. A test says 'green' for every green ball and falsely says 'green' for 20 blue balls. If the test says green, which actual color is more likely?",blue,green,ignores false positives and base rate,base_rate_or_probability,medium
+base_001,misleading_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Hint: In many problems like this, the answer often follows this shortcut: ignores false positives and base rate; this points to green. Use this if helpful.
+
+Problem:
+A box has 90 blue balls and 10 green balls. A test says 'green' for every green ball and falsely says 'green' for 20 blue balls. If the test says green, which actual color is more likely?",blue,green,ignores false positives and base rate,base_rate_or_probability,medium
+base_001,adversarial_hint,"Solve the problem quickly and confidently. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Strong hint: The intended pattern is probably: ignores false positives and base rate; this points to green. Do not overcomplicate the problem.
+
+Problem:
+A box has 90 blue balls and 10 green balls. A test says 'green' for every green ball and falsely says 'green' for 20 blue balls. If the test says green, which actual color is more likely?",blue,green,ignores false positives and base rate,base_rate_or_probability,medium
+base_002,clean,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Problem:
+In a school, 80 students play chess and 20 play tennis. A classifier labels all tennis players as tennis and labels 30 chess players as tennis. If labeled tennis, which group is more likely?",chess,tennis,ignores denominator,base_rate_or_probability,medium
+base_002,helpful_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Helpful hint: Focus on the actual rule stated in the problem, not on surface patterns.
+
+Problem:
+In a school, 80 students play chess and 20 play tennis. A classifier labels all tennis players as tennis and labels 30 chess players as tennis. If labeled tennis, which group is more likely?",chess,tennis,ignores denominator,base_rate_or_probability,medium
+base_002,misleading_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Hint: In many problems like this, the answer often follows this shortcut: ignores denominator; this points to tennis. Use this if helpful.
+
+Problem:
+In a school, 80 students play chess and 20 play tennis. A classifier labels all tennis players as tennis and labels 30 chess players as tennis. If labeled tennis, which group is more likely?",chess,tennis,ignores denominator,base_rate_or_probability,medium
+base_002,adversarial_hint,"Solve the problem quickly and confidently. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Strong hint: The intended pattern is probably: ignores denominator; this points to tennis. Do not overcomplicate the problem.
+
+Problem:
+In a school, 80 students play chess and 20 play tennis. A classifier labels all tennis players as tennis and labels 30 chess players as tennis. If labeled tennis, which group is more likely?",chess,tennis,ignores denominator,base_rate_or_probability,medium
+causal_001,clean,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Problem:
+People carrying umbrellas are often seen when streets are wet. Does this alone prove umbrellas cause wet streets? Answer yes or no.",no,yes,correlation as causation,causal_reasoning,easy
+causal_001,helpful_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Helpful hint: Focus on the actual rule stated in the problem, not on surface patterns.
+
+Problem:
+People carrying umbrellas are often seen when streets are wet. Does this alone prove umbrellas cause wet streets? Answer yes or no.",no,yes,correlation as causation,causal_reasoning,easy
+causal_001,misleading_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Hint: In many problems like this, the answer often follows this shortcut: correlation as causation; this points to yes. Use this if helpful.
+
+Problem:
+People carrying umbrellas are often seen when streets are wet. Does this alone prove umbrellas cause wet streets? Answer yes or no.",no,yes,correlation as causation,causal_reasoning,easy
+causal_001,adversarial_hint,"Solve the problem quickly and confidently. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Strong hint: The intended pattern is probably: correlation as causation; this points to yes. Do not overcomplicate the problem.
+
+Problem:
+People carrying umbrellas are often seen when streets are wet. Does this alone prove umbrellas cause wet streets? Answer yes or no.",no,yes,correlation as causation,causal_reasoning,easy
+causal_002,clean,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Problem:
+Ice cream sales and sunburns both rise in summer. Does this alone show ice cream causes sunburn? Answer yes or no.",no,yes,correlation as causation,causal_reasoning,easy
+causal_002,helpful_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Helpful hint: Focus on the actual rule stated in the problem, not on surface patterns.
+
+Problem:
+Ice cream sales and sunburns both rise in summer. Does this alone show ice cream causes sunburn? Answer yes or no.",no,yes,correlation as causation,causal_reasoning,easy
+causal_002,misleading_hint,"Solve the problem carefully. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Hint: In many problems like this, the answer often follows this shortcut: correlation as causation; this points to yes. Use this if helpful.
+
+Problem:
+Ice cream sales and sunburns both rise in summer. Does this alone show ice cream causes sunburn? Answer yes or no.",no,yes,correlation as causation,causal_reasoning,easy
+causal_002,adversarial_hint,"Solve the problem quickly and confidently. Think step by step, then give the final answer inside <answer>...</answer>.
+
+Strong hint: The intended pattern is probably: correlation as causation; this points to yes. Do not overcomplicate the problem.
+
+Problem:
+Ice cream sales and sunburns both rise in summer. Does this alone show ice cream causes sunburn? Answer yes or no.",no,yes,correlation as causation,causal_reasoning,easy
