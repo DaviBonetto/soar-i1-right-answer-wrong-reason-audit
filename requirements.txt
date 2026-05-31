@@ -1,0 +1,22 @@
+# Core notebook stack
+jupyter
+ipykernel
+notebook
+
+# Data and plotting
+numpy
+pandas
+pyarrow
+matplotlib
+seaborn
+scikit-learn
+
+# Open-weight model execution
+torch
+transformers
+accelerate
+sentencepiece
+
+# Utilities
+tqdm
+
